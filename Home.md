@@ -7,6 +7,6 @@
   3) Renomear Release para CEF
   4) Mover o conteúdo de Resources para CEF
   5) Baixar o js.abr e renomear para wbotce.js: [js.abr](https://github.com/mikelustosa/Projeto-TInject/blob/master/Source/JS/js.abr)
-  6) Instalar WBotCE\componente\Pacote\wbotce_pack.lpk
-  7) Mover CEF para WBotCE\demo\Lazarus\bin
-  8) Compilar WBotCE\demo\Lazarus\Demo.lpr
+  6) Instalar `WBotCE\componente\Pacote\wbotce_pack.lpk`
+  7) Mover CEF para `WBotCE\demo\Lazarus\bin`
+  8) Compilar `WBotCE\demo\Lazarus\Demo.lpr`
